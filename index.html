@@ -34,12 +34,12 @@
 <body>
 <main>
 <h1>TV Remote Privacy Policy</h1>
-<p class="meta">Last updated: 27 November 2026</p>
-<p>TV Remote has no accounts and no servers of its own. It talks to your TVs over your home network. Beyond that, the version from Google Play sends usage statistics and crash reports, and only if you agree.</p>
+<p class="meta">Last updated: 29 November 2026</p>
+<p>TV Remote has no accounts and no servers of its own. It talks to your TVs over your home network. Beyond that, the version from Google Play sends usage statistics and crash reports, and only if you agree. If a TV will not connect, you can send us a connection report yourself.</p>
 <h2 id="who-is-responsible">Who is responsible</h2>
 <p>Mirhashem Mousavi Mehmandousti, the developer of TV Remote, is the controller of your data in the sense of the GDPR. See "Contact" below.</p>
 <h2 id="your-tvs-and-your-home-network">Your TVs and your home network</h2>
-<p>To find your TVs, the app looks for them on the Wi-Fi network your phone is on (SSDP, mDNS and similar local discovery). It then connects to each TV directly to send key presses, text, volume and app launches, and to show what the TV reports back, such as its name, model and installed apps. All of this stays between your phone and your TV; none of it is sent to us or to anyone else.</p>
+<p>To find your TVs, the app looks for them on the Wi-Fi network your phone is on (SSDP, mDNS and similar local discovery). It then connects to each TV directly to send key presses, text, volume and app launches, and to show what the TV reports back, such as its name, model and installed apps. All of this stays between your phone and your TV; none of it is sent to us or to anyone else, unless you send a connection report (see below).</p>
 <p>Some TVs hand the app a pairing key or token so they accept it the next time. These keys, the list of your TVs, the remote you used last and your settings are stored on your device only. They may be included in your personal device backup if you have backups enabled. Deleting the app removes them.</p>
 <h2 id="casting-photos-and-videos">Casting photos and videos</h2>
 <p>When you choose a photo or video to show on a TV, the system picker gives the app only that file. The app serves it from your phone to the TV over your home network while it plays; it is not uploaded anywhere. Casting to a Chromecast or Google TV uses the Google Cast framework in Google Play services, which Google provides under its own policies.</p>
@@ -53,6 +53,13 @@
     <li><strong>Crashlytics</strong> records crashes: the stack trace, device model, system version, app version and an installation identifier. It is not used for advertising.</li>
 </ul>
 <p>Neither ever includes your TVs, what you watch, or the photos and videos you cast. Both are provided by Google; see the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+<h2 id="connection-report-you-send">Connection report you send</h2>
+<p>This section applies to every version of the app. While the app runs, it keeps a short log of how it found and talked to your TVs, so that you can send it if a TV will not connect. The log is kept in memory only: it is never saved, and it is gone when the app closes.</p>
+<ul>
+    <li><strong>What it holds:</strong> the app version and store, your phone's system version and model, each TV's kind, brand, model and network port, the steps the app took (connecting, pairing, keys sent) and the errors your TVs answered, with the time of each.</li>
+    <li><strong>What it leaves out:</strong> TV names, network and MAC addresses, device identifiers, pairing codes, keys and tokens, the text you type, and which apps you open. These are removed as each line is written, not when the report is sent.</li>
+</ul>
+<p>The app never sends the report by itself. Under "Report a connection problem" at the bottom of the TV list, or from a notice on the remote, you see the whole report first. You then send it from your own mail app, or copy it and send it as you like. Your email address and anything you add to the mail reach us with it.</p>
 <h2 id="no-ads-no-purchases">No ads, no purchases</h2>
 <p>The app shows no ads and has no in-app purchases.</p>
 <h2 id="legal-bases-gdpr">Legal bases (GDPR)</h2>
@@ -60,17 +67,20 @@
     <li>Usage statistics and crash reports: your consent (Art. 6(1)(a) GDPR, and the rules on storing or reading information on your device).</li>
     <li>Remembering your answer: legal obligation and legitimate interest in meeting it (Art. 6(1)(c) and (f)).</li>
     <li>Talking to your TVs: performance of what you asked the app to do (Art. 6(1)(b)); this data never leaves your home network.</li>
+    <li>A connection report you send: your request for help, and your consent in sending it (Art. 6(1)(b) and (a)).</li>
 </ul>
 <h2 id="recipients-and-transfers">Recipients and transfers</h2>
 <p>Google Ireland Limited and Google LLC process the statistics and crash reports as described in their policies. Data may be transferred to the United States and other countries; Google relies on the EU–US Data Privacy Framework and standard contractual clauses for this.</p>
+<p>A connection report you send by email passes through your mail provider and ours (Gmail, provided by Google), and is read only by the developer to fix the problem.</p>
 <h2 id="how-long-data-is-kept">How long data is kept</h2>
-<p>Analytics data tied to an identifier is kept for at most 14 months, crash reports for 90 days. Data on your device stays until you delete the app.</p>
+<p>Analytics data tied to an identifier is kept for at most 14 months, crash reports for 90 days. Data on your device stays until you delete the app. A connection report you send is kept until the problem it reports is fixed, and deleted then or earlier if you ask.</p>
 <h2 id="your-rights">Your rights</h2>
 <p>You can ask for access to your data, its correction or deletion, restriction of its processing, a copy in a portable format, and you can object to processing and withdraw consent at any time. You can also complain to your data protection authority. Because the app has no accounts, please include how we can find your data when you write to us; deleting the app cuts the link to past data.</p>
 <h2 id="deleting-your-data">Deleting your data</h2>
 <ul>
     <li>To stop sending and delete what is still on your device: turn off "Crash reports and statistics" at the bottom of the TV list. Unsent crash reports are deleted and the analytics identifier on your device is reset.</li>
     <li>To have statistics and crash reports already sent deleted: write to the email address under "Contact" with the subject "Delete my TV Remote data". We ask Google to delete the data linked to your device and confirm within 30 days. Nothing is kept afterwards; crash reports are deleted after 90 days in any case.</li>
+    <li>To have a connection report you sent deleted: write to the same address. The log on your phone needs nothing: it is gone when the app closes.</li>
     <li>Everything else (your TVs, pairing keys, settings) is only on your device: deleting the app deletes it.</li>
 </ul>
 <h2 id="children">Children</h2>
